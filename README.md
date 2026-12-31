@@ -1,10 +1,18 @@
-# Kairoplexis
+![Kairoplexis](assets/logo.jpg)
 
-Dari bahasa Yunani *kairos* (saat yang menentukan) dan *plexis* (hantaman): pukulan yang mendarat tepat pada waktunya.
+# Kairoplexis
 
 Panduan untuk Claude Code: membuat skill, ultimate, dan adegan aksi Roblox dari video acuan. Mencakup gerak badan, efek 3D, kamera, cahaya, dan suara, lalu mengukur hasilnya terhadap acuan.
 
-## Pasang
+## Install cepat
+
+Kirim perintah ini ke Claude Code di folder proyek Anda:
+
+```
+install this skill https://github.com/arrxz/kairoplexis
+```
+
+## Pasang manual
 
 1. Unduh lewat tombol **Code > Download ZIP**, lalu ekstrak.
 2. Salin folder `.claude` ke folder proyek Anda. Kalau proyek sudah punya folder `.claude`, gabungkan isinya, jangan menimpa. Di Mac folder ini tersembunyi; tekan `Cmd+Shift+.` untuk menampilkannya.
